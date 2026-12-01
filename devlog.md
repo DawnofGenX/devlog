@@ -2044,3 +2044,29 @@
 - **Link:** http://arxiv.org/abs/2611.36076v1
 
 > Maintaining manufacturing machines is costly and hard to schedule: operators must reserve a maintenance window, procure replacement parts, and decide which machine to service first. Data-driven remaining-useful-life (RUL) estimation predicts when a machine will fail and enables planning ahead, yet it requires run-to-failure histories that production assets rarely provide. Preventive maintenance tr...
+
+## 2026-12-01
+
+
+### Paper 1 — When and Why Muon Wins: A Complexity-Theoretic Separation from SGD
+
+- **Authors:** Hongyi Tao, Dingzhi Yu, Difan Zou, Lijun Zhang
+- **Link:** http://arxiv.org/abs/2611.41906v1
+
+> Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions, SGD is already minimax optimal, leaving no room for any worst-case complexity improvement. We show...
+
+
+### Paper 2 — Hodge Spectral Concentration in Simplicial Complex Neural Networks
+
+- **Authors:** Iris Liao, Maximilian Krahn, Emre Ulusoy, Lennart Bastian et al. (5 total)
+- **Link:** http://arxiv.org/abs/2611.41894v1
+
+> Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that characterizes these dynamics through the Hodge decomposition: rather than a single energy, as used for over-smoothing and -sharpening in graph neural networks, we track the feature-normalized lower an...
+
+
+### Paper 3 — FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows
+
+- **Authors:** Guy Levy, Dana Cohen-Bar, Dor Verbin, Or Patashnik et al. (5 total)
+- **Link:** http://arxiv.org/abs/2611.41893v1
+
+> Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a challenging global optimization problem. Per-scene optimization techniques typically address this through heuristics for in...
