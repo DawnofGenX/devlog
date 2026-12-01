@@ -2070,3 +2070,29 @@
 - **Link:** http://arxiv.org/abs/2611.41893v1
 
 > Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a challenging global optimization problem. Per-scene optimization techniques typically address this through heuristics for in...
+
+## 2026-12-02
+
+
+### Paper 1 — Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks
+
+- **Authors:** Valdenegro-Toro, Matias
+- **Link:** https://arxiv.org/abs/2611.37960
+
+> The topic of uncertainty in machine learning intersects both statistics and machine learning. Statistics is the art of data and uncertainty, while machine learning is the science of building models that learn from data and attempt to make correct predictions. The combination of both is uncertainty in machine learning, where the aim is to jointly make correct predictions and estimate their error. U...
+
+
+### Paper 2 — Structural Imagination Spaces: A Formal Theory of Layered Internal Structure
+
+- **Authors:** Ha, Chulsu
+- **Link:** https://arxiv.org/abs/2611.37961
+
+> The Theory of Structural Imagination (TSI) proposes that an internal representation for reasoning and action should be specified by the structures it preserves and the transformations it supports, rather than by its storage format alone. This paper gives a consolidated formal core. A state is a typed relational functor on a finite presented schema, a simplicial complex and metric on a common tagge...
+
+
+### Paper 3 — Redefining the Pareto Frontier with AWX, a Swarm-Native Agent Orchestration with Cost-Aware Multi-Tier Intelligence
+
+- **Authors:** Gupta, Akash, Billa, Srinivas, Amatriain, Xavi
+- **Link:** https://arxiv.org/abs/2611.37962
+
+> Production deployments of large language models face a cost-quality dilemma: frontier models are expensive at scale, while cheaper models fail unpredictably. We present Agent Weaver eXtreme (AWX), a domain-agnostic framework that coordinates heterogeneous LLMs through swarm-intelligence-inspired stigmergic signals. AWX attains accuracy comparable to state-of-the-art frontier LLMs at a fraction of...
