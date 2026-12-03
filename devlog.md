@@ -2096,3 +2096,29 @@
 - **Link:** https://arxiv.org/abs/2611.37962
 
 > Production deployments of large language models face a cost-quality dilemma: frontier models are expensive at scale, while cheaper models fail unpredictably. We present Agent Weaver eXtreme (AWX), a domain-agnostic framework that coordinates heterogeneous LLMs through swarm-intelligence-inspired stigmergic signals. AWX attains accuracy comparable to state-of-the-art frontier LLMs at a fraction of...
+
+## 2026-12-03
+
+
+### Paper 1 — Mixing Expertise with Confidence: A Mixture of Experts Framework for Robust Multi-Modal Continual Learning
+
+- **Authors:** Md Abdullah Al Forhad, Yuansheng Zhu, Abhinab Acharya, Xumin Liu et al. (6 total)
+- **Link:** http://arxiv.org/abs/2612.03084v1
+
+> The Mixture of Experts (MoE) framework is widely used in continual learning to mitigate catastrophic forgetting. MoEs typically combine a small inter-task shared parameter space with largely independent expert parameters. However, as the number of tasks increases, the shared space becomes a bottleneck, reintroducing forgetting, while fully independent experts require explicit task ID predictors (e...
+
+
+### Paper 2 — Domain-Adapted Stable Diffusion for Mask-Guided Residential Landscape Inpainting: A Small-Data Case Study
+
+- **Authors:** Moazzam Umer Gondal, Muhammad Arham, Abdullah Umar, Hamad Ul Qudous
+- **Link:** http://arxiv.org/abs/2612.03083v1
+
+> Text-guided diffusion models can generate convincing outdoor scenes, but redesigning the garden in a photograph of a real home requires two things that general-purpose models do not provide by default: familiarity with landscaping vocabulary (decking, stone pathways, hedging, raised planters) and strict preservation of everything outside the region being redesigned. We study a simple recipe that t...
+
+
+### Paper 3 — Strong EEG Decoding without EEG-Specific Pretraining: A Simple Reversible Interface for Vision Backbones
+
+- **Authors:** Zi Liang, Haibo He, Peng Hu, Lian Li et al. (9 total)
+- **Link:** http://arxiv.org/abs/2612.03068v1
+
+> EEG foundation models have shown strong transfer performance, but the added value of EEG-specific pretraining relative to readily available cross-modal pretrained models remains insufficiently characterized. We ask whether a structured visual expression of EEG can enable strong decoding without EEG-specific pretraining. We introduce exactly invertible phase-interleaved temporal folding, a paramete...
