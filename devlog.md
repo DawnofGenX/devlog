@@ -2122,3 +2122,29 @@
 - **Link:** http://arxiv.org/abs/2612.03068v1
 
 > EEG foundation models have shown strong transfer performance, but the added value of EEG-specific pretraining relative to readily available cross-modal pretrained models remains insufficiently characterized. We ask whether a structured visual expression of EEG can enable strong decoding without EEG-specific pretraining. We introduce exactly invertible phase-interleaved temporal folding, a paramete...
+
+## 2026-12-04
+
+
+### Paper 1 — Preference-guided Pareto enhancement for complementary low-light object detection
+
+- **Authors:** Augustina C. Amakor, Sebastian Peitz
+- **Link:** http://arxiv.org/abs/2612.06155v1
+
+> Low-light image enhancement usually produces single enhanced images, although different enhancement trade-offs may preserve complementary object information. We propose a detector-aware multiobjective framework that formulates a lightweight zero-reference light- and contrast-enhancement (LE-CE) network as a six-objective problem and uses preference-guided Pareto exploration to generate multiple re...
+
+
+### Paper 2 — Revisiting Machine Learning for Koopman Operator Methods
+
+- **Authors:** João Böger, Oskar Bohn Lassen, Niccolò Zagli, Simon Driscoll et al. (5 total)
+- **Link:** http://arxiv.org/abs/2612.06148v1
+
+> Koopman operator methods describe nonlinear dynamics through linear evolution in a space of observables, increasingly learned from data. Yet low prediction error alone does not establish a useful finite-dimensional Koopman representation. In particular, propagating observables with the Koopman matrix and reprojecting each predicted state back into observable space define different predictors: the...
+
+
+### Paper 3 — RAPID: How to distill models in-domain (fast)
+
+- **Authors:** Felix B. Mueller, Jan F. Meier, Alexander Ecker, Timo Lüddecke
+- **Link:** http://arxiv.org/abs/2612.06138v1
+
+> Vision foundation models provide strong general-purpose features, but their size and compute requirements make them impractical for many real-world deployments. At the same time, typical application domains often require only a fraction of the foundation model's capabilities. This mismatch makes in-domain distillation attractive: rather than preserving generality, a foundation model is compressed...
