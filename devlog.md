@@ -2174,3 +2174,29 @@
 - **Link:** http://arxiv.org/abs/2612.06308v1
 
 > Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can s...
+
+## 2026-12-06
+
+
+### Paper 1 — Learning to Learn Experiential Knowledge
+
+- **Authors:** Tong Chen, Teng Xiao, Mohan Cao, Chuanyang Jin et al. (8 total)
+- **Link:** http://arxiv.org/abs/2612.06319v1
+
+> Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures t...
+
+
+### Paper 2 — Sphere Encoders for One-Step Text-to-Image Generation
+
+- **Authors:** Ruchit Rawal, Menglin Jia, Kaiyu Yue, Tom Goldstein
+- **Link:** http://arxiv.org/abs/2612.06311v1
+
+> One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere approach to text-to-image generation while leveraging the latent space of a standard frozen visual enc...
+
+
+### Paper 3 — Introspective Features for Failure Prediction in Vision-Language-Action Models
+
+- **Authors:** Ziyao Shangguan, Ann Song, Tesca Fitzgerald
+- **Link:** http://arxiv.org/abs/2612.06308v1
+
+> Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can s...
