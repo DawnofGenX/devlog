@@ -2200,3 +2200,29 @@
 - **Link:** http://arxiv.org/abs/2612.06308v1
 
 > Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can s...
+
+## 2026-12-07
+
+
+### Paper 1 — Predicting Final Model Behavior with Function Coordinates is Feasible
+
+- **Authors:** George Stoica, Yashas Samaga, Ali Farhadi, Ranjay Krishna et al. (5 total)
+- **Link:** http://arxiv.org/abs/2612.07984v1
+
+> Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final pred...
+
+
+### Paper 2 — Manifold-Weighted Neural Networks
+
+- **Authors:** Junyu Ren, Lek-Heng Lim
+- **Link:** http://arxiv.org/abs/2612.07950v1
+
+> We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one that includes many well-known manifolds in geometry and physics, and that is complete in a qualified...
+
+
+### Paper 3 — PANAME: An Open-Source Library for Evaluating the Privacy of AI Models
+
+- **Authors:** Raphaël Couronné, Nicolas Berkouk, Benoît Marion, Javier Rojas Balderrama et al. (24 total)
+- **Link:** http://arxiv.org/abs/2612.07943v1
+
+> We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering...
