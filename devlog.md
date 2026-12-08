@@ -2226,3 +2226,29 @@
 - **Link:** http://arxiv.org/abs/2612.07943v1
 
 > We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering...
+
+## 2026-12-08
+
+
+### Paper 1 — EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders
+
+- **Authors:** Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik, Kaede Shiohara
+- **Link:** http://arxiv.org/abs/2612.11716v1
+
+> Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational...
+
+
+### Paper 2 — How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies
+
+- **Authors:** Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj, Zheyang Qin et al. (8 total)
+- **Link:** http://arxiv.org/abs/2612.11710v1
+
+> Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction,...
+
+
+### Paper 3 — Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own
+
+- **Authors:** Liang Yue, Lekai Chen, Alvaro Velasquez, Eric A. Vance et al. (5 total)
+- **Link:** http://arxiv.org/abs/2612.11691v1
+
+> When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's...
