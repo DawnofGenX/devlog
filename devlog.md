@@ -2252,3 +2252,29 @@
 - **Link:** http://arxiv.org/abs/2612.11691v1
 
 > When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's...
+
+## 2026-12-09
+
+
+### Paper 1 — Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue
+
+- **Authors:** Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis
+- **Link:** http://arxiv.org/abs/2612.13673v1
+
+> AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the...
+
+
+### Paper 2 — Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?
+
+- **Authors:** Mina Mikhael
+- **Link:** http://arxiv.org/abs/2612.13667v1
+
+> Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against...
+
+
+### Paper 3 — Why Does Deep Learning Generalize? Coherent Fitting
+
+- **Authors:** Takuo Hamaguchi
+- **Link:** http://arxiv.org/abs/2612.13660v1
+
+> Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To esta...
