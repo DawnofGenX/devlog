@@ -2278,3 +2278,29 @@
 - **Link:** http://arxiv.org/abs/2612.13660v1
 
 > Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To esta...
+
+## 2026-12-10
+
+
+### Paper 1 — Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers
+
+- **Authors:** Yunjae Won, Hyeonbin Hwang, Minjoon Seo, Seong Joon Oh
+- **Link:** http://arxiv.org/abs/2612.15491v1
+
+> Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propo...
+
+
+### Paper 2 — On the science of autonomous research and discovery I
+
+- **Authors:** Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada, Ethan Lake et al. (8 total)
+- **Link:** http://arxiv.org/abs/2612.15488v1
+
+> We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoreti...
+
+
+### Paper 3 — Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use
+
+- **Authors:** Xvyuan Liu, Honglin Zhang, Zhiheng Zheng, Zhaolu Wang et al. (24 total)
+- **Link:** http://arxiv.org/abs/2612.15470v1
+
+> Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillati...
