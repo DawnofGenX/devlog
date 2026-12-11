@@ -2330,3 +2330,29 @@
 - **Link:** http://arxiv.org/abs/2612.15470v1
 
 > Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillati...
+
+## 2026-12-12
+
+
+### Paper 1 — SoPhy: Physically Plausible Video Generation via Self-Distillation
+
+- **Authors:** Md Haider Zama, David Romero, Salman Khan, Ivan Laptev et al. (5 total)
+- **Link:** http://arxiv.org/abs/2612.17344v1
+
+> Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simpl...
+
+
+### Paper 2 — Learning Electron Densities for Quantum-Informed Modeling of Biological Systems
+
+- **Authors:** Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas, Franco Pellegrini et al. (13 total)
+- **Link:** http://arxiv.org/abs/2612.17340v1
+
+> All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and gen...
+
+
+### Paper 3 — A reliable AI-powered Kaplan-Meier estimator
+
+- **Authors:** Rebecca Farina, Allen Goodman, Nikita Makarov, Clara Fannjiang
+- **Link:** http://arxiv.org/abs/2612.17321v1
+
+> A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patient. Suppose one also has access to the covariates of many more individuals from the same population,...
