@@ -2382,3 +2382,29 @@
 - **Link:** http://arxiv.org/abs/2612.17321v1
 
 > A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patient. Suppose one also has access to the covariates of many more individuals from the same population,...
+
+## 2026-12-15
+
+
+### Paper 1 — EigenMark : Robust and Undetectable Image Watermarking
+
+- **Authors:** Syamantak Kumar, Brian Jiang, Noah Golowich, Purnamrita Sarkar
+- **Link:** http://arxiv.org/abs/2612.19030v1
+
+> We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contr...
+
+
+### Paper 2 — Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs
+
+- **Authors:** Daniel Sanchez, Tolga Birdal, Stefanos Zafeiriou, Simone Foti et al. (5 total)
+- **Link:** http://arxiv.org/abs/2612.19029v1
+
+> Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferent...
+
+
+### Paper 3 — HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering
+
+- **Authors:** João Viterbo Vieira, José P. Carvalho, A. Pedro Aguiar
+- **Link:** http://arxiv.org/abs/2612.19018v1
+
+> Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is s...
