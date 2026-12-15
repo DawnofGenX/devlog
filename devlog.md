@@ -2408,3 +2408,29 @@
 - **Link:** http://arxiv.org/abs/2612.19018v1
 
 > Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is s...
+
+## 2026-12-16
+
+
+### Paper 1 — SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning
+
+- **Authors:** Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu, Qiayuan Liao et al. (5 total)
+- **Link:** http://arxiv.org/abs/2612.22962v1
+
+> General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained...
+
+
+### Paper 2 — Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis
+
+- **Authors:** Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam
+- **Link:** http://arxiv.org/abs/2612.22960v1
+
+> Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input es...
+
+
+### Paper 3 — Provenance Tracing for World Models: Was This Agent Trained in My World Model?
+
+- **Authors:** Bihe Zhao, Xun Wang, Franziska Boenisch, Adam Dziedzic
+- **Link:** http://arxiv.org/abs/2612.22953v1
+
+> World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model...
