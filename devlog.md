@@ -2434,3 +2434,29 @@
 - **Link:** http://arxiv.org/abs/2612.22953v1
 
 > World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model...
+
+## 2026-12-17
+
+
+### Paper 1 — DeFormer: Latent-Based Music Source Separation Beyond Four Stems
+
+- **Authors:** Or Tal, Yossi Adi
+- **Link:** http://arxiv.org/abs/2612.27220v1
+
+> In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation...
+
+
+### Paper 2 — Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation
+
+- **Authors:** Chao Liu, Ying Shen, Shaowei Liu, Julius Berner et al. (12 total)
+- **Link:** http://arxiv.org/abs/2612.27215v1
+
+> Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher...
+
+
+### Paper 3 — Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development
+
+- **Authors:** Mantas Mazeika, Addison J. Wu, Richard Ren, Matei Anghel et al. (9 total)
+- **Link:** http://arxiv.org/abs/2612.27214v1
+
+> Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks t...
