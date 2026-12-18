@@ -2460,3 +2460,29 @@
 - **Link:** http://arxiv.org/abs/2612.27214v1
 
 > Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks t...
+
+## 2026-12-18
+
+
+### Paper 1 — Self-Sparsifying Representations in Joint-Embedding Predictive Architectures
+
+- **Authors:** Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer, Salman Khan et al. (5 total)
+- **Link:** http://arxiv.org/abs/2612.29447v1
+
+> Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We theref...
+
+
+### Paper 2 — Joint Discrete Diffusion
+
+- **Authors:** Andreas Bjerregaard, Ole Winther
+- **Link:** http://arxiv.org/abs/2612.29437v1
+
+> Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model...
+
+
+### Paper 3 — Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes
+
+- **Authors:** Zehao Chen, Guojun Liu
+- **Link:** http://arxiv.org/abs/2612.29435v1
+
+> Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four chan...
