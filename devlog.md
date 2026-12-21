@@ -2538,3 +2538,29 @@
 - **Link:** http://arxiv.org/abs/2612.29435v1
 
 > Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four chan...
+
+## 2026-12-21
+
+
+### Paper 1 — CaRP: Confidence and Reliability in Parsing
+
+- **Authors:** Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey
+- **Link:** http://arxiv.org/abs/2612.31361v1
+
+> Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong. We introduce CaRP (Confidence and Reliability in Parsing), a benchmark for evaluating calibration, er...
+
+
+### Paper 2 — WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion
+
+- **Authors:** Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat, Ismini Lourentzou
+- **Link:** http://arxiv.org/abs/2612.31360v1
+
+> Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning. W...
+
+
+### Paper 3 — Optimal Sequential Calibration
+
+- **Authors:** Georgy Noarov
+- **Link:** http://arxiv.org/abs/2612.31356v1
+
+> We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against every adaptive adversary, the forecaster's cumulative $\ell_1$ calibration error is at most $T^{γ^*+o(1)}$ in expectati...
