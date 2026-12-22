@@ -2564,3 +2564,29 @@
 - **Link:** http://arxiv.org/abs/2612.31356v1
 
 > We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against every adaptive adversary, the forecaster's cumulative $\ell_1$ calibration error is at most $T^{γ^*+o(1)}$ in expectati...
+
+## 2026-12-22
+
+
+### Paper 1 — Atlas: Persistent Spatial Memory for Map-Grounded World Generation
+
+- **Authors:** Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan, Philip Torr et al. (7 total)
+- **Link:** http://arxiv.org/abs/2612.35528v1
+
+> Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than w...
+
+
+### Paper 2 — StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache
+
+- **Authors:** Bin Xiao, Yuanhao Guo, Li Yuan, Yonghong Tian et al. (5 total)
+- **Link:** http://arxiv.org/abs/2612.35527v1
+
+> Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a...
+
+
+### Paper 3 — OmegaLoop: Towards Scalable Deep Looping in Language Models
+
+- **Authors:** Jingbo Zhou, Huan Ma, Xinjiang Lu, Yihao Lv et al. (8 total)
+- **Link:** http://arxiv.org/abs/2612.35519v1
+
+> Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly wit...
