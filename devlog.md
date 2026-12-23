@@ -2590,3 +2590,29 @@
 - **Link:** http://arxiv.org/abs/2612.35519v1
 
 > Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly wit...
+
+## 2026-12-23
+
+
+### Paper 1 — Is Human Mathematics Learnable Because It Is Compressible?
+
+- **Authors:** Yamazaki, Masahito
+- **Link:** https://arxiv.org/abs/2612.31380
+
+> Human mathematics uses definitions and lemmas to state long formal deductions concisely. We ask whether this compressibility helps neural networks learn mathematics, training about 12,000 networks, mostly small transformers, on synthetic tasks. (1) At fixed entropy, excess loss on flat controls is up to 34 times that on hierarchical corpora for small training sets. (2) In group word problems, grow...
+
+
+### Paper 2 — UniTra: Learning Unified Transition Representations for Latent World Models
+
+- **Authors:** Wang, Chensheng, Li, Yunfan, Li, Boyun, Hu, Peng et al. (6 total)
+- **Link:** https://arxiv.org/abs/2612.31430
+
+> World models commonly learn forward dynamics by predicting future states from current states and actions. Yet the same interaction can also be formulated through inverse dynamics, which infers the action from the initial and resulting states, and backward dynamics, which infers the initial state from the action and resulting state. These formulations capture different environment dynamics underlyi...
+
+
+### Paper 3 — Optimal Consistency-Robustness Tradeoffs for the Learning-Augmented $k$-Server Problem
+
+- **Authors:** Chen, Zhengbin, Liang, Yunsen, Wang, Xinyu, Xin, Jiayi
+- **Link:** https://arxiv.org/abs/2612.31462
+
+> We study the consistency-robustness tradeoff for the $k$-server problem on arbitrary metric spaces with one predicted server index per request. Exact consistency requires the algorithm to match the offline optimum whenever the predicted moves form an optimal solution. We prove that the optimal worst-case competitive ratio under exact consistency is $2k-1$, even for randomized algorithms. For every...
