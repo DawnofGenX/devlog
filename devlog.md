@@ -2616,3 +2616,29 @@
 - **Link:** https://arxiv.org/abs/2612.31462
 
 > We study the consistency-robustness tradeoff for the $k$-server problem on arbitrary metric spaces with one predicted server index per request. Exact consistency requires the algorithm to match the offline optimum whenever the predicted moves form an optimal solution. We prove that the optimal worst-case competitive ratio under exact consistency is $2k-1$, even for randomized algorithms. For every...
+
+## 2026-12-24
+
+
+### Paper 1 — Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact
+
+- **Authors:** Kamrul Hasan
+- **Link:** http://arxiv.org/abs/2612.39747v1
+
+> Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlow...
+
+
+### Paper 2 — DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts
+
+- **Authors:** Hongbo Zhao, Fanhu Zeng, Mingkun Yang, Fei Zhu et al. (8 total)
+- **Link:** http://arxiv.org/abs/2612.39741v1
+
+> Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are esp...
+
+
+### Paper 3 — Characterizing and Optimizing LLM Serving on Chiplet GPUs
+
+- **Authors:** Chihan Cui, Yang Zhou, Ming Liu
+- **Link:** http://arxiv.org/abs/2612.39729v1
+
+> The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer direction, con...
