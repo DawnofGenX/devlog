@@ -2668,3 +2668,29 @@
 - **Link:** http://arxiv.org/abs/2612.41421v1
 
 > Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive...
+
+## 2026-12-26
+
+
+### Paper 1 — Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning
+
+- **Authors:** Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan et al. (5 total)
+- **Link:** http://arxiv.org/abs/2612.41432v1
+
+> Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the te...
+
+
+### Paper 2 — MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution
+
+- **Authors:** Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi
+- **Link:** http://arxiv.org/abs/2612.41428v1
+
+> Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Mul...
+
+
+### Paper 3 — Learning to Trade Efficiently with Financial World Models
+
+- **Authors:** Humzah Merchant, Bradford Levy, Randall Balestriero
+- **Link:** http://arxiv.org/abs/2612.41421v1
+
+> Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive...
